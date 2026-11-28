@@ -24,7 +24,7 @@ Link to StreamLit hosting : \<to be added>
 |       Member Name               | Github Profile Links   |
 | ------------------------------- |----------------------- |
 | Ankit Aggarwal (Domain Mentor)  |[MasterANK](https://github.com/MasterANK)|
-| Krishna Sethi                   |[krishnasethi99](https://github.com/krishnasethi99) |
+| Abhay Narula                   |[Abhay-Narula](https://github.com/Abhay-Narula) |
 
 
 
